@@ -21,4 +21,7 @@ else:
     temperature = data["main"]["temp"]
     description = data["weather"][0]["description"]
 
-    print(f"in {city_name} the temperature is {temperature} with {description}")
+    print("weather report")
+    print(f"city = {city_name}")
+    print(f"temperature = {temperature} degree celsius")
+    print(f"description = {description}")
